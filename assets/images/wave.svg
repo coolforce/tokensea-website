@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="896" viewBox="0 0 1754 896" role="img" aria-labelledby="title desc">
+  <title id="title">Dark blue ocean wave background</title>
+  <desc id="desc">A stylized vector ocean wave on a deep navy background, designed as a website hero background.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06101d"/>
+      <stop offset="0.45" stop-color="#071829"/>
+      <stop offset="1" stop-color="#020812"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="44%" cy="47%" r="48%">
+      <stop offset="0" stop-color="#0b75c9" stop-opacity="0.35"/>
+      <stop offset="0.42" stop-color="#063b73" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#020812" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="waveDeep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#031326"/>
+      <stop offset="0.22" stop-color="#063769"/>
+      <stop offset="0.52" stop-color="#0b68b6"/>
+      <stop offset="1" stop-color="#031121"/>
+    </linearGradient>
+
+    <linearGradient id="waveFace" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#0f86db" stop-opacity="0.95"/>
+      <stop offset="0.34" stop-color="#084b8d" stop-opacity="0.92"/>
+      <stop offset="0.75" stop-color="#03152b" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#010713"/>
+    </linearGradient>
+
+    <linearGradient id="foam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.42" stop-color="#ccecff"/>
+      <stop offset="1" stop-color="#52baf0" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.05  0 0 0 0 0.45  0 0 0 0 0.90  0 0 0 0.55 0"/>
+      <feBlend in="SourceGraphic" mode="screen"/>
+    </filter>
+
+    <filter id="mist" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+
+    <clipPath id="heroClip">
+      <rect width="1754" height="896" rx="0"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="1754" height="896" fill="url(#bg)"/>
+    <rect width="1754" height="896" fill="url(#glow)"/>
+
+    <!-- distant waterline -->
+    <path d="M0 678 C210 654 354 674 525 659 C735 641 894 671 1091 657 C1297 643 1453 663 1754 641 L1754 896 L0 896 Z" fill="#020a14" opacity="0.65"/>
+    <path d="M0 702 C220 685 348 704 532 691 C739 678 900 701 1090 684 C1276 669 1456 686 1754 666" fill="none" stroke="#0b4d86" stroke-width="2" opacity="0.65"/>
+    <path d="M0 728 C248 711 428 735 628 711 C846 686 1040 723 1264 702 C1459 684 1600 704 1754 692" fill="none" stroke="#0a63af" stroke-width="1.2" opacity="0.45"/>
+
+    <!-- main wave body -->
+    <path d="M0 514 C126 475 240 438 365 425 C488 412 598 439 690 491 C779 541 878 622 1068 664 C1261 706 1484 695 1754 667 L1754 896 L0 896 Z" fill="url(#waveDeep)" opacity="0.95"/>
+
+    <!-- curling face -->
+    <path d="M0 522 C112 478 235 445 352 446 C462 447 545 488 585 552 C620 608 590 653 518 663 C424 676 330 632 242 604 C143 573 72 555 0 548 Z" fill="url(#waveFace)" opacity="0.97"/>
+
+    <!-- inner barrel shadow -->
+    <path d="M104 533 C228 465 372 450 474 498 C541 529 573 576 563 617 C550 670 462 673 372 640 C279 606 214 562 104 533 Z" fill="#020915" opacity="0.82"/>
+    <path d="M159 527 C263 488 389 478 473 524 C527 554 548 590 531 618 C504 662 404 642 323 609 C258 582 212 551 159 527 Z" fill="#062d56" opacity="0.78"/>
+    <path d="M246 518 C331 501 415 510 469 551 C496 572 499 599 477 611 C430 637 343 605 288 571 C263 556 248 538 246 518 Z" fill="#0c65aa" opacity="0.55"/>
+
+    <!-- sweeping wave highlights -->
+    <g fill="none" stroke-linecap="round" opacity="0.72">
+      <path d="M0 536 C151 484 307 452 457 481 C571 504 639 570 741 617" stroke="#1587d4" stroke-width="3"/>
+      <path d="M0 563 C179 518 324 500 454 535 C556 562 618 609 719 643" stroke="#0b5f9f" stroke-width="2"/>
+      <path d="M0 590 C170 547 316 540 442 574 C540 601 608 642 728 673" stroke="#0d77c4" stroke-width="1.5"/>
+      <path d="M58 620 C213 579 330 582 448 615 C538 640 614 665 776 685" stroke="#0b4f87" stroke-width="1.6"/>
+      <path d="M14 653 C190 625 340 628 518 660 C696 692 923 703 1160 681" stroke="#0f76c9" stroke-width="1.1" opacity="0.55"/>
+      <path d="M299 447 C395 455 493 492 563 555" stroke="#44b9ff" stroke-width="1.1" opacity="0.55"/>
+      <path d="M330 468 C430 487 517 541 575 601" stroke="#73cdfc" stroke-width="0.9" opacity="0.42"/>
+    </g>
+
+    <!-- crest and foam -->
+    <path d="M182 454 C245 421 331 401 417 418 C498 434 563 476 626 514 C689 553 771 579 863 591 C771 610 684 605 607 580 C522 552 448 506 372 491 C295 476 235 486 182 454 Z" fill="url(#foam)" opacity="0.9" filter="url(#softGlow)"/>
+    <path d="M392 421 C483 430 548 469 618 508 C690 548 774 573 866 590 C755 596 658 574 565 526 C502 493 453 456 392 421 Z" fill="#ffffff" opacity="0.52" filter="url(#mist)"/>
+    <path d="M468 486 C574 520 675 571 837 588 C744 620 633 610 530 566 C456 535 396 502 309 492 C369 480 415 471 468 486 Z" fill="#b7e8ff" opacity="0.55"/>
+
+    <!-- breaking spray -->
+    <g fill="#e8f8ff" opacity="0.92" filter="url(#softGlow)">
+      <circle cx="399" cy="388" r="4"/><circle cx="435" cy="386" r="3"/><circle cx="476" cy="404" r="5"/><circle cx="509" cy="397" r="2.5"/>
+      <circle cx="533" cy="425" r="4"/><circle cx="572" cy="432" r="3"/><circle cx="617" cy="459" r="4.5"/><circle cx="658" cy="474" r="3"/>
+      <circle cx="700" cy="502" r="4"/><circle cx="744" cy="518" r="2.8"/><circle cx="783" cy="536" r="3.4"/><circle cx="829" cy="551" r="2.5"/>
+      <circle cx="363" cy="367" r="2"/><circle cx="310" cy="384" r="2.6"/><circle cx="273" cy="410" r="2.2"/><circle cx="644" cy="414" r="2"/>
+      <circle cx="724" cy="462" r="1.8"/><circle cx="792" cy="491" r="2"/><circle cx="883" cy="537" r="1.8"/><circle cx="925" cy="554" r="1.5"/>
+    </g>
+
+    <g fill="#b7e8ff" opacity="0.65">
+      <circle cx="452" cy="364" r="1.7"/><circle cx="488" cy="371" r="1.2"/><circle cx="548" cy="388" r="1.4"/><circle cx="590" cy="398" r="1.1"/>
+      <circle cx="634" cy="420" r="1.4"/><circle cx="690" cy="439" r="1.3"/><circle cx="757" cy="464" r="1.5"/><circle cx="824" cy="501" r="1.2"/>
+      <circle cx="913" cy="534" r="1.4"/><circle cx="995" cy="569" r="1.1"/><circle cx="1042" cy="589" r="1.2"/>
+    </g>
+
+    <!-- foreground water -->
+    <path d="M0 725 C234 702 432 721 638 707 C847 693 1040 718 1259 702 C1453 688 1602 704 1754 694 L1754 896 L0 896 Z" fill="#010814" opacity="0.86"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M0 746 C218 728 410 751 636 732 C863 714 1035 746 1288 727 C1482 711 1630 729 1754 720" stroke="#0d5fa1" stroke-width="1.2" opacity="0.55"/>
+      <path d="M0 778 C252 759 460 788 728 766 C941 748 1120 778 1332 761 C1520 746 1650 761 1754 755" stroke="#0a4578" stroke-width="1.1" opacity="0.45"/>
+      <path d="M0 812 C274 795 520 815 744 798 C950 782 1120 810 1368 790 C1537 777 1649 789 1754 783" stroke="#063b6c" stroke-width="1" opacity="0.35"/>
+    </g>
+
+    <!-- subtle vignette -->
+    <rect width="1754" height="896" fill="none" stroke="#000" stroke-width="80" opacity="0.18"/>
+  </g>
+</svg>
